@@ -13,7 +13,7 @@ I'm an Artificial Intelligence undergraduate at Bahria University (Karachi Campu
 | [Face Clustering](https://github.com/Yusrayaseen/face-clustering) | Unsupervised clustering of LFW faces with PCA, K-Means, Agglomerative, DBSCAN and SOM | scikit-learn, OpenCV, MiniSom |
 | [Voice-Based Emotion Classification with Fuzzy Logic](https://github.com/Yusrayaseen/voice-emotion-classification-fuzzy-logic) | Fuzzy inference system on CREMA-D pitch/energy features, benchmarked against a Decision Tree | scikit-fuzzy, Librosa, scikit-learn |
 | [Color-Based Object Recognition](https://github.com/Yusrayaseen/color-based-object-recognition) | Custom CNN built from scratch for color-based object sorting | TensorFlow, Keras, OpenCV |
-| [Investment Behavior Analysis](https://github.com/Yusrayaseen/investment-behavior-analysis) | Data cleaning, imputation, outlier handling and EDA on the UCI Automobile dataset | pandas, Seaborn, Matplotlib |
+| [Investment Behavior Analysis](https://github.com/Yusrayaseen/investment-behavior-analysis) | Cleaning a 40-response investor survey and analysing investment preferences through two interactive dashboards | Python, pandas, Power BI, DAX |
 
 ## Skills & Tools
 
