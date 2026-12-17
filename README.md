@@ -13,7 +13,7 @@ I'm an Artificial Intelligence undergraduate at Bahria University (Karachi Campu
 | [Face Clustering](https://github.com/Yusrayaseen/face-clustering) | Unsupervised clustering of LFW faces with PCA, K-Means, Agglomerative, DBSCAN and SOM | scikit-learn, OpenCV, MiniSom |
 | [Voice-Based Emotion Classification with Fuzzy Logic](https://github.com/Yusrayaseen/voice-emotion-classification-fuzzy-logic) | Fuzzy inference system on CREMA-D pitch/energy features, benchmarked against a Decision Tree | scikit-fuzzy, Librosa, scikit-learn |
 | [Color-Based Object Recognition](https://github.com/Yusrayaseen/color-based-object-recognition) | Custom CNN built from scratch for color-based object sorting | TensorFlow, Keras, OpenCV |
-| [PAI Lab — Automobile Data Analysis](https://github.com/Yusrayaseen/pai-lab-automobile-data-analysis) | Data cleaning, imputation, outlier handling and EDA on the UCI Automobile dataset | pandas, Seaborn, Matplotlib |
+| [Investment Behavior Analysis](https://github.com/Yusrayaseen/investment-behavior-analysis) | Data cleaning, imputation, outlier handling and EDA on the UCI Automobile dataset | pandas, Seaborn, Matplotlib |
 
 ## Skills & Tools
 
@@ -25,9 +25,9 @@ I'm an Artificial Intelligence undergraduate at Bahria University (Karachi Campu
 
 ## Connect with Me
 
-- 📧 Email: [yusrayaseen19@gmail.com](mailto:yusrayaseen19@gmail.com)
-- 💼 LinkedIn: [yusra-yaseen-ba7749335](https://www.linkedin.com/in/yusra-yaseen-ba7749335)
-- 💻 GitHub: [@Yusrayaseen](https://github.com/Yusrayaseen)
+-  Email: [yusrayaseen19@gmail.com](mailto:yusrayaseen19@gmail.com)
+-  LinkedIn: [yusra-yaseen-ba7749335](https://www.linkedin.com/in/yusra-yaseen-ba7749335)
+-  GitHub: [@Yusrayaseen](https://github.com/Yusrayaseen)
 
 ---
 
